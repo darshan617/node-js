@@ -43,6 +43,7 @@ app.get("/", (req, res) => {
   });
 });
 
+// slug and query para
 app.get("/users/:id", (req, res) => {
   const user = users.find((item) => item.id === Number(req.params.id));
   // FOR QUER PARAMS
